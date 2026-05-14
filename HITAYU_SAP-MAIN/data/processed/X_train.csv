@@ -1,0 +1,5 @@
+severity,symptom1_Body ache,symptom1_Fever,symptom1_Headache,symptom1_Runny Nose,symptom1_Stomach pain,symptom2_Chills,symptom2_Cough,symptom2_Nausea,symptom2_Sneezing,symptom2_Weakness,symptom3_Fatigue,symptom3_Fever,symptom3_Sore Throat,symptom3_Sweats,symptom3_Vomiting
+8,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+6,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+9,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+3,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0

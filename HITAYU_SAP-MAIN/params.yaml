@@ -1,0 +1,9 @@
+preprocess:
+  test_size: 0.2
+  random_state: 42
+
+train:
+  rf_n_estimators: 100
+  xgb_n_estimators: 100
+  mlp_hidden_layers: [100, 50]
+  random_state: 42

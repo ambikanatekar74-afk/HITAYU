@@ -1,0 +1,20 @@
+symptom1,symptom2,symptom3,severity,disease
+Fever,Cough,Fatigue,8,COVID-19
+Headache,Nausea,Vomiting,7,Migraine
+Fever,Chills,Sweats,6,High Fever
+Runny Nose,Sneezing,Sore Throat,3,Common Cold
+Body ache,Weakness,Fever,9,Dengue
+Stomach pain,Nausea,Fever,8,Typhoid
+Burning Urination, Pelvic Pain, Fever, 6, Urinary Tract Infection
+Sore Throat ,Fever, Swollen Glands, 5, Tonsillitis
+Blurred Vision,Headache,Dizziness,8,Hypertension
+Fever,Cough,Breathing Difficulty,9,Pneumonia
+Skin Rash,Itching,Redness,4,Eczema
+Weight Gain,Fatigue,Dry Skin,6,Hypothyroidism
+Weight Loss,Increased Appetite,Sweating,7,Hyperthyroidism
+Ear Pain,Fever,Hearing Loss,5,Ear Infection
+Back Pain,Fever,Burning Urination,7,Kidney Infection
+Cough,Sneezing,Fever,4,Flu
+Vomiting,Dehydration,Weakness,7,Gastroenteritis
+Tremor,slow Movement,Muscle Rigidity,8,Parkinson's Disease
+Memory Loss,Confusion,Mood changes,6,alzheimer's Disease

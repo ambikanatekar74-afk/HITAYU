@@ -1,0 +1,5 @@
+generic_name,brand_names,disease_codes,dosage_form,severity_flag
+Paracetamol,"Crocin, Tylenol",High Fever,Tablet,Low
+Ibuprofen,"Advil, Motrin",Migraine,Tablet,Moderate
+Azithromycin,Zithromax,Typhoid,Tablet,Critical
+Remdesivir,Veklury,COVID-19,Injection,Critical

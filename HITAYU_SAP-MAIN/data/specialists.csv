@@ -1,0 +1,15 @@
+name,hospital,rating,availability,contact,lat,lng
+Dr. Smith,City Central Hospital,4.8,True,123-456-7890,40.7128,-74.0060
+Dr. Jane Doe,Metro Health Clinic,4.6,True,098-765-4321,40.7150,-74.0080
+Dr. Adam,General Hospital,4.9,True,111-222-3333,40.7200,-74.0100
+Dr. John Smith
+City Care Hospital,4.8,Mon–Fri 9AM–5PM,+1-202-555-0101,40.7128,-74.0060
+Dr. Emily Johnson,Green Valley Clinic,4.5,Mon–Sat 10AM–6PM,+1-202-555-0102,34.0522,-118.2437
+Dr. Michael Brown,Sunrise Medical Center,4.7,Tue–Sun 8AM–4PM,+1-202-555-0103,41.8781,-87.6298
+Dr. Sarah Wilson,Hope Hospital,4.6,24 Hours,+1-202-555-0104,29.7604,-95.3698
+Dr. David Lee,Metro Health Clinic,4.4,Mon–Fri 11AM–7PM,+1-202-555-0105,37.7749,-122.4194
+Dr. Olivia Martin,Wellness Hospital,4.9,Mon–Sat 9AM–3PM,+1-202-555-0106,51.5074,-0.1278
+Dr. James Anderson,Care Plus Hospital,4.3,Mon–Fri 8AM–2PM,+1-202-555-0107,48.8566,2.3522
+Dr. Sophia Thomas,LifeLine Medical,4.7,Sat–Sun 10AM–8PM,+1-202-555-0108,35.6895,139.6917
+Dr. Daniel White,Global Health Hospital,4.5,24 Hours,+1-202-555-0109,28.6139,77.2090
+Dr. Emma Harris,Prime Care Clinic,4.6,Mon–Sat 7AM–5PM,+1-202-555-0110,19.0760,72.8777
